@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photosnap Pricing</title>
+    <link rel="shortcut icon" href="favicon/google-photos.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="photosnap-header">
+        <figure>
+            <a href="index.html">
+                <img class="photosnap-header__logo" src="assets/shared/desktop/logo.svg" alt="logo">
+            </a>
+        </figure>
+
+        <nav class="photosnap-header__nav">
+            <ul class="photosnap-header__nav-items">
+                <li class="photosnap-header__nav-item"><a href="stories.html">Stories</a></li>
+                <li class="photosnap-header__nav-item"><a href="features.html">Features</a></li>
+                <li class="photosnap-header__nav-item"><a href="pricing.html">Pricing</a></li>
+            </ul>
+        </nav>
+
+        <button class="photosnap-header__btn">Get an invite</button>
+
+        <button class="photosnap-header__menu-btn">
+            <img src="assets/shared/mobile/menu.svg" alt="menu">
+        </button>
+    </header>
+
+    <main>
+        <section class="hero hero--pricing">
+            <div class="hero__content-wrapper">
+                <div class="hero__info">
+                    <h1 class="hero__title">Pricing</h1>
+                    <p class="hero__description">Create a your stories, Photosnap is a platform for photographers and
+                        visual storytellers.
+                        It’s the simple way to create and share your photos.</p>
+                </div>
+            </div>
+
+            <div class="hero__img-wrapper">
+                <picture>
+                    <source media="(min-width: 1024px)" srcset="assets/pricing/desktop/hero.jpg">
+
+                    <source media="(min-width: 820px)" srcset="assets/pricing/tablet/hero.jpg">
+
+                    <img class="hero__img" src="assets/pricing/desktop/hero.jpg" alt="woamn with camera">
+                </picture>
+            </div>
+        </section>
+
+        <section class="pricing">
+            <div class="pricing__toggle-container">
+                <span class="pricing__monthly">Monthly</span>
+                <button class="pricing__toggle-btn">
+                    <span class="pricing__round-btn"></span>
+                </button>
+                <span class="pricing__yearly">Yearly</span>
+            </div>
+
+            <div class="pricing__cards">
+                <!-- pricing card 1 -->
+                <article class="pricing__cards-item">
+                    <div class="pricing__cards-item-content">
+                        <div class="pricing__cards-info-wrapper">
+                            <h2 class="pricing__cards-item-title">Basic</h2>
+                            <p class="pricing__cards-item-description">Includes basic usage of our platform. Recommended
+                                for
+                                new
+                                and aspiring photographers.</p>
+                        </div>
+
+                        <div class="pricing__cards-price-wrapper">
+                            <p class="pricing__cards-item-price">$19.00</p>
+                            <span class="pricing__cards-item-monthy">per month</span>
+                        </div>
+                    </div>
+                    <button class="pricing__cards-item-btn">Pick Plan</button>
+                </article>
+
+                <!-- pricing card 2 -->
+                <article class="pricing__cards-item pricing__cards-item--black-bg">
+                    <div class="pricing__cards-item-content">
+                        <div class="pricing__cards-info-wrapper">
+                            <h2 class="pricing__cards-item-title">Pro</h2>
+                            <p class="pricing__cards-item-description">More advanced features available. Recommended for
+                                photography veterans and professionals.</p>
+                        </div>
+
+                        <div class="pricing__cards-price-wrapper">
+                            <p class="pricing__cards-item-price">$39.00</p>
+                            <span class="pricing__cards-item-monthy">per month</span>
+                        </div>
+                    </div>
+                    <button class="pricing__cards-item-btn">Pick Plan</button>
+                </article>
+
+                <!-- pricing card 3 -->
+                <article class="pricing__cards-item">
+                    <div class="pricing__cards-item-content">
+                        <div class="pricing__cards-info-wrapper">
+                            <h2 class="pricing__cards-item-title">Business</h2>
+                            <p class="pricing__cards-item-description">Additional features available such as more
+                                detailed
+                                metrics. Recommended for business owners.</p>
+                        </div>
+
+                        <div class="pricing__cards-price-wrapper">
+                            <p class="pricing__cards-item-price">$99.00</p>
+                            <span class="pricing__cards-item-monthy">per month</span>
+                        </div>
+                    </div>
+                    <button class="pricing__cards-item-btn">Pick Plan</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="compare">
+            <h2 class="compare__title">Compare</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th class="compare__metrics">The Features</th>
+                        <th class="compare__metrics">Basic</th>
+                        <th class="compare__metrics">Pro</th>
+                        <th class="compare__metrics">Business</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Unlimited Story Posting</td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Unlimited Photo Upload</td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Embedding Custom Content</td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Customize Metadata</td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Metrics</td>
+                        <td></td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Photo Downloads</td>
+                        <td></td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Search Engine Indexing</td>
+                        <td></td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Custom Analytics</td>
+                        <td></td>
+                        <td></td>
+                        <td><img src="assets/pricing/desktop/check.svg" alt="check"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="cta">
+            <h2 class="cta__title">We're in Beta. Get your invite today!</h2>
+            <button class="cta__invite-btn">
+                Get an invite
+                <img src="assets/shared/desktop/arrow.svg" alt="arrow">
+            </button>
+        </section>
+    </main>
+
+    <footer class="photosnap-footer">
+
+        <div class="photosnap-footer__left-sec">
+            <div class="photosnap-footer__logo-socials-wrapper">
+                <figure>
+                    <img class="photosnap-footer__logo" src="assets/shared/desktop/logo.svg" alt="logo">
+                </figure>
+
+                <div class="photosnap-footer__socials">
+                    <figure>
+                        <a target="_blank" href="http://www.facebook.com">
+                            <img class="photosnap-footer__social-icon" src="assets/shared/desktop/facebook.svg"
+                                alt="facebook">
+                        </a>
+                    </figure>
+
+                    <figure>
+                        <a target="_blank" href="http://www.youtube.com">
+                            <img class="photosnap-footer__social-icon" src="assets/shared/desktop/youtube.svg"
+                                alt="youtube">
+                        </a>
+                    </figure>
+
+                    <figure>
+                        <a target="_blank" href="http://www.twitter.com">
+                            <img class="photosnap-footer__social-icon" src="assets/shared/desktop/twitter.svg"
+                                alt="twitter">
+                        </a>
+                    </figure>
+
+                    <figure>
+                        <a target="_blank" href="http://www.pintrest.com">
+                            <img class="photosnap-footer__social-icon" src="assets/shared/desktop/pinterest.svg"
+                                alt="pinterest">
+                        </a>
+                    </figure>
+
+                    <figure>
+                        <a target="_blank" href="http://www.instagram.com">
+                            <img class="photosnap-footer__social-icon" src="assets/shared/desktop/instagram.svg"
+                                alt="instagram">
+                        </a>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="photosnap-footer__links">
+                <ul class="photosnap-footer__links-items">
+                    <li class="photosnap-footer__links-item"><a href=" #">home</a></li>
+                    <li class="photosnap-footer__links-item"><a href=" #">Stories</a></li>
+                    <li class="photosnap-footer__links-item"><a href=" #">Features</a></li>
+                    <li class="photosnap-footer__links-item"><a href=" #">Pricing</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="photosnap-footer__right-sec">
+            <button class="photosnap-footer__invite-btn">
+                Get an invite
+                <img src="assets/shared/desktop/arrow.svg" alt="arrow">
+            </button>
+
+            <p class="photosnap-footer__copyright">Copyright 2019. All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+
+</html>
